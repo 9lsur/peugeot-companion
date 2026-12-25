@@ -1,0 +1,19 @@
+{
+  "name": "Peugeot e-3008",
+  "short_name": "Peugeot",
+  "description": "Peugeot vehicle, charging and journey companion",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f6f4",
+  "theme_color": "#cfe13c",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
